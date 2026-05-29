@@ -12,3 +12,9 @@ venv/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Rapport / présentation (hors dépôt public)
+Picture/
+PPT.pptx
+RAP.pdf
+rapport_pfa.tex
